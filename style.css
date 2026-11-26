@@ -299,7 +299,8 @@ h1 em, h2 em { color: var(--gold-light); font-weight: 400; }
   line-height: 1;
 }
 .scripture-inner { position: relative; z-index: 1; width: min(100%, 780px); }
-.scripture-inner blockquote { margin: 2.7rem 0 0; }
+.scripture-intro { max-width: 500px; margin: 1.2rem auto 0; color: #d3d1ca; font-family: var(--serif); font-size: 1.05rem; }
+.scripture-inner blockquote { margin: 1.6rem 0 0; }
 .scripture-inner blockquote p {
   margin: 0;
   color: var(--ivory);
@@ -485,7 +486,7 @@ html.js-enabled .reveal.is-visible { opacity: 1; transform: translateY(0); }
   .tribute-copy .lead { font-size: 1.25rem; }
   .tribute-rule { margin-top: 3rem; }
   .scripture { min-height: 470px; padding-top: 5rem; padding-bottom: 5rem; }
-  .scripture-inner blockquote { margin-top: 2rem; }
+  .scripture-inner blockquote { margin-top: 1.25rem; }
   .scripture-inner blockquote p { font-size: clamp(1.9rem, 9vw, 3rem); }
   .scripture-decoration { top: 6rem; left: -1rem; font-size: 19rem; }
   .prayer { gap: 2.6rem; }
